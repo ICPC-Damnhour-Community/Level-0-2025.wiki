@@ -7,8 +7,8 @@ Welcome to the **Level 0 - 2025 Training**! This platform will guide you through
 ## 🌟 Important Platforms and Tools
 
 - **Vjudge Groups:**  
-   - [Join Sheets Group]()  
-   - [Join Contests Group]()
+   - [Join Sheets Group](https://youtu.be/EGMLIhuNNGo?si=yI2tInX9O6OK_UGH)  
+   - [Join Contests Group (Not Yet)](#)
 
 - **Codeforces:**  
    - [Link to Codeforces](https://codeforces.com/)  
@@ -28,13 +28,13 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 
 | Week | Topic                                                                                         | 
 |------|-----------------------------------------------------------------------------------------------|
-| [**Week 0** - Getting Started](#) | *Introduction to programming, online judges, and setting up your environment.* |
-| [**Week 1**](#)                  | *Basic syntax and input/output in C++.*                                                 |
-| [**Week 2**](#)                  | *Conditions.*                                                                           |
-| [**Week 3**](#)                  | *Loops.*                                                                                |
-| [**Week 4**](#)                  | *Arrays.*                                                                               |
-| [**Week 5**](#)                  | *Functions and Recursion.*                                                              |
-| [**Week 6**](#)                  | *Introduction to Object-oriented programming (OOP).*                                    |
+| [**Week 0**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-0) | *Introduction to programming, online judges, and setting up your environment.*   |
+| [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-1)                  | *Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and output, Errors, Comments.* |
+| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-2)                  | *Conditions: If-Else, Switch & Loops: For, While, Do-while.*                                                                            |
+| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-3)                  | *Arrays: 1D, 2D, and 3D arrays.*                                                                               |
+| [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-4)                  | *Functions: Creating and using functions, Built-in Functions, Char Arrays, and Strings Functions.*                                                                         |
+| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-5)                  | *Structures, STL1: Vector, Pair, and Recursive Functions (Recursion).*                                                             |
+| [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-6)                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
 
 ---
 
