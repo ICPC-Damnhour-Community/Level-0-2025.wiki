@@ -25,7 +25,7 @@ Prepare yourself for the upcoming weeks by watching the videos and setting up yo
 | Tool               | Description                                                      | Link                                                                                                     |
 |--------------------|------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | **CLion** (The Best)          | A free IDE for students with university email addresses.            | [Set up CLion](https://www.youtube.com/watch?v=tS4HOYEllUE)                                             |
-| **VS Code**        | A lightweight and popular code editor with C++ support.       | [Set up VS Code](https://www.youtube.com/watch?v=R-Hu5rdn-vc)                                          |
+| **VS Code**        | A lightweight and popular code editor with C++ support.       | [Set up VS Code](https://youtu.be/k4I_EUa9CCg?si=D70I_JGbr-pFTGhT)                                          |
 | **Code::Blocks**   | An easy-to-use IDE, available for direct use.| [Set up Code::Blocks](https://youtu.be/_NethtgMc64)                               |
 | **Online Compiler**| Test your C++ code quickly online without any setup.            | [Programiz - Online C++ Compiler](https://www.programiz.com/cpp-programming/online-compiler/)           |
 
