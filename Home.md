@@ -44,9 +44,9 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 ## 📖 How to Use This Wiki
 
 1. Watch this video to learn how to use the wiki effectively [Not Yet](https://youtube/....).
-2. Each week has its own page with videos, problem sheets, and resources—go through them in sequence.
+2. Each week has its own page with videos, problem sheets, and resources—go through them in sequence. 
 3. Don’t hesitate to ask questions in our [Discord Server](https://discord.gg/NqxMdtDpeq) 💬!
 
 ---
 
-**Good luck!** 🍀 Let’s dive into the exciting world of competitive programming and problem-solving!
+**Good luck and have fun in the world of competitive programming and problem-solving!** 🎯
