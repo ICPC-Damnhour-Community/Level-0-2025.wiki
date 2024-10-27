@@ -1,4 +1,3 @@
-Welcome to the Level-0-2025 wiki!
 # ICPC Damanhour Community - Level 0 Problem Solving Training 🚀
 
 Welcome to the **Level 0 - 2025 Training**! This platform will guide you through your journey to becoming proficient in competitive programming.
