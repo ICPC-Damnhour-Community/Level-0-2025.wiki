@@ -4,7 +4,7 @@ This week is all about introductions. We’ll cover the basics of programming, c
 
 ---
 
-## Week 0 Overview 📅
+## Overview 📅
 Prepare yourself for the upcoming weeks by watching the videos and setting up your coding environment. By the end of this week, you should be comfortable with the basics of programming and familiar with online competitive programming platforms.
 
 ### Videos and Resources 🎥
