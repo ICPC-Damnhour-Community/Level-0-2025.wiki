@@ -4,14 +4,14 @@ This week is all about introductions. We’ll cover the basics of programming, c
 
 ---
 
-## Overview 📅
+## Overview 📌
 Prepare yourself for the upcoming weeks by watching the videos and setting up your coding environment. By the end of this week, you should be comfortable with the basics of programming and familiar with online competitive programming platforms.
 
 ### Videos and Resources 🎥
 
 | Section                               | Description                                                                                          | Link                                                                                                           |
 |---------------------------------------|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| **Info Session**                      | Overview of the training, what to expect, and how to succeed.  📋                                                  | [Watch Info Session](#)                                                                                        |
+| **Info Session**                      | Overview of the training, what to expect, and how to succeed.  📋                                                  | [Not Yet](#)                                                                                        |
 | **Introduction to Programming**       | Learn the basics of programming.  📚                                                                   | [Watch Video](https://youtu.be/YS1v0-wifg8?si=o9i-4wNfoHKmj3hu&t=224)                                          |
 | **Programming Competitions**          | Understand why programming competitions are important.  🏆                                            | - [What and Why](https://youtu.be/YcRMNzLTIfg) <br> - [ACM ICPC, ACPC, ECPC](https://youtu.be/TngPtAFRcbE)   |
 | **Online Judges**                     | Get familiar with online judges and registration for platforms.  💻                                     | [Online Judges Overview](https://www.youtube.com/watch?v=VDKDU5A2AIM)                                          |
