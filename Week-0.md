@@ -1,4 +1,4 @@
-# Week 0 - Getting Started 🚀
+# Getting Started 🚀
 
 This week is all about introductions. We’ll cover the basics of programming, competitive programming, and setting up the necessary tools. 
 
