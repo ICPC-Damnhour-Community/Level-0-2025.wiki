@@ -30,7 +30,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |------|-----------------------------------------------------------------------------------------------|
 | [**Week 0**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-0) | *Introduction to programming, online judges, and setting up your environment.*   |
 | [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-1)                  | *Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and output, Errors, Comments.* |
-| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-2)                  | *Conditions: If-Else, Switch|
+| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-2)                  | *Conditions: If-Else, Switch*|
 | [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-3)                  | *Loops: For, While, Do-while.*                                                                            |
 | [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-4)                  | *Arrays: 1D, 2D, and 3D arrays.*                                                                               |
 | [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-5)                  | *Functions: Creating and using functions, Built-in Functions, Char Arrays, and Strings Functions.*                                                                         |
