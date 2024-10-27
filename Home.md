@@ -4,7 +4,7 @@ Welcome to the **Level 0 - 2025 Training**! This platform will guide you through
 
 ---
 
-## 🌟 Important Platforms and Tools
+## 🌟 Important Platforms
 
 - **Vjudge Groups:**  
    - [Join Sheets Group](https://vjudge.net/group/level_0_training?r=YthRphD6paCe0u09lzSR)  
