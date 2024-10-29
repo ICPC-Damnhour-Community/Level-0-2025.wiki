@@ -35,7 +35,7 @@ Prepare yourself for the upcoming weeks by watching the videos and setting up yo
 
 [Join](https://discord.gg/NqxMdtDpeq) the **ICPC Damanhour Community Discord Server** for live sessions, announcements, and Q&A.  
 Our server is where the community meets to discuss and solve problems. Make sure to stay connected! 🔗
-- Watch this video to learn how to use the server effectively: [Not Yet](https://youtube/..)
+- Watch this video to learn how to use the server effectively: [Our Server Tutorial](https://drive.google.com/file/d/1NbvMbPUumc_7Dw5Va2QuoUoCddPgLUze/view)
 
 ---
 
