@@ -9,7 +9,7 @@
 
 | 📝 **Topic**                   | **Type**         | 🔗 **Link**                                                                                      |
 |--------------------------------|------------------|-------------------------------------------------------------------------------------------------|
-| **Introduction to C++**        | 🎬 Video          | [Watch Here](https://www.youtube.com/watch?v=AGR49zMW1yw)                                            |
+| **Introduction to C++ (2024 Session)**        | 🎬 Video          | [Watch Here](https://www.youtube.com/watch?v=AGR49zMW1yw)                                            |
 | **Introduction to C++**        | 📄 Slides         | [View](https://www.canva.com/design/DAGU87lmCiU/bp3iq1YRyrsGPqXDZLHNMw/edit?utm_content=DAGU87lmCiU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 | **Printing in C++**            | 🎬 Video          | [Watch Here](https://youtu.be/EN1kX4HIPgs?si=siYnZ-defMZGpSIW)                               |
 | **Handling Errors**            | 🎬 Video          | [Watch Here](https://youtu.be/I11mfEdfh-4?si=WtrTpvV_ADVRhgL9)                               |
@@ -29,6 +29,7 @@
 
 ## 📄 Practice Sheet
 
+📌 **How to solve your first problem in Vjudge? and how to ask for help in discord?**: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
 - **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/667824)
 - **Problems**:
   
