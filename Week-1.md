@@ -21,9 +21,11 @@
 
 ## 🎥 Lecture Session
 
-- **Recording**: *To be added soon*
+- **Recording**: [Watch Here](https://www.youtube.com/watch?v=ufewd45YZkU)
 - **Codes and Solutions**: *To be added soon*
-- **Additional resources mentioned**: *To be added soon*
+- **Additional resources mentioned**: 
+   - [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)
+   - [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)
 
 ---
 
