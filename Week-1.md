@@ -32,12 +32,12 @@
 ## 📄 Practice Sheet
 
 📌 **How to solve your first problem in Vjudge? and how to ask for help in discord?**: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/667824)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/670119)
 - **Problems**:
   
 | 🔍 **Problem Name**          | 🎥 **Video Solution**                    | 💻 **Code Solution**                  |
 |------------------------------|------------------------------------------|---------------------------------------|
-| **[A - Problem Title](#)**   | [Watch Solution](#)                  | [Code](#)                          |
+| **[A - Say Hello With C++](#)**   | [Watch Solution](https://youtu.be/36zf4OF8jug?si=TBbR8C32ZEduuMg2)                  | [Code](#)                          |
 | **[B - Problem Title](#)**   | [Watch Solution](#)                  | [Code](#)                          |
 | **[C - Problem Title](#)**   | [Watch Solution](#)                  | [Code](#)                          |
 | ...                          | ...                                      | ...                                   |
