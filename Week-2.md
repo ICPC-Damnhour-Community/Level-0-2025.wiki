@@ -1,0 +1,43 @@
+# Conditions
+
+Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fundamental concept for making decisions in programming. By the end of the week, you'll understand how to use conditional statements like `if-else` and `switch` to control the flow of your program based on different criteria.
+
+---
+
+## 📚 Key Resources
+
+| 📝 **Topic**                     | **Type**         | 🔗 **Link**                                                                                          |
+|----------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
+| **Conditions (2024 Session)**    | 🎬 Video         | [Watch Here (Condition Part)](https://youtu.be/u-twOxjsLGU)                                         |
+| **Conditions**                   | 📄 Slides        | *To be added soon*                                                                                  |
+| **Selection**                    | 🎬 Video         | [Watch Here](https://youtu.be/xmjB7u7mHWE?si=w51IQP8lGW5XhTMU)                                      |
+
+---
+
+## 🎥 Lecture Session
+
+- **Recording**: *To be added soon*
+- **Codes and Solutions**: *To be added soon*
+- **Additional resources mentioned**: *To be added soon*
+
+---
+
+## 📄 Practice Sheet
+
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/)
+- **Problems**:
+  
+| 🔍 **Problem Name**               | 🎥 **Video Solution**                                                                                    | 💻 **Code Solution**                                                                                      |
+|-----------------------------------|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| **A - Title**                     | [Watch Solution](https://youtu.be)                                                                       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/A.cpp)          |
+| **B - Title**                     | [Watch Solution](https://youtu.be)                                                                       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/B.cpp)          |
+
+---
+
+## 💬 Community Support
+
+For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
+
+---
+
+✨ **Good luck, and have a great week!** 🎉
