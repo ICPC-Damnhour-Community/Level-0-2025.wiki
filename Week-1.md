@@ -37,7 +37,8 @@
 | **[Again Twenty Five!](https://codeforces.com/contest/630/problem/A)**  | - [Mohamed Awad](#) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Again_Twenty_Five!.cpp) <br> |
 | **[Digit](https://codeforces.com/group/iEA3POa8Ps/contest/270648/problem/C)**               | - [Mohamed Awad](#) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Digit.cpp)                   |
 
----## 📄 Practice Sheet
+---
+## 📄 Practice Sheet
 
 📌 **How to solve your first problem in Vjudge? and how to ask for help in discord?**: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
 - **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/670119)
