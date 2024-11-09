@@ -24,7 +24,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/670940)
 - **Problems**:
   
 | 🔍 **Problem Name**               | 🎥 **Video Solution**                                                                                    | 💻 **Code Solution**                                                                                      |
