@@ -32,10 +32,10 @@
 
 | 🔍 **Problem Name**         | 🎥 **Video Solution**                               | 💻 **Code Solution**                                                                                                                        |
 |-----------------------------|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| **[Canals of Beersheba](https://codeforces.com/group/Rilx5irOux/contest/538517/problem/C)** | - [Mohamed Awad](#) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Canals_of_Beersheba.cpp)             |
-| **[Largest Number](https://codeforces.com/group/iEA3POa8Ps/contest/270789/problem/G)**      | - [Mohamed Awad](#) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Largest_Number.cpp)          |
-| **[Again Twenty Five!](https://codeforces.com/contest/630/problem/A)**  | - [Mohamed Awad](#) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Again_Twenty_Five!.cpp) <br> |
-| **[Digit](https://codeforces.com/group/iEA3POa8Ps/contest/270648/problem/C)**               | - [Mohamed Awad](#) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Digit.cpp)                   |
+| **[Canals of Beersheba](https://codeforces.com/group/Rilx5irOux/contest/538517/problem/C)** | - [Mohamed Awad](https://www.youtube.com/watch?v=rc11-Z881Yw&t=505s) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Canals_of_Beersheba.cpp)             |
+| **[Largest Number](https://codeforces.com/group/iEA3POa8Ps/contest/270789/problem/G)**      | - [Mohamed Awad](https://www.youtube.com/watch?v=rc11-Z881Yw&t=3246s) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Largest_Number.cpp)          |
+| **[Again Twenty Five!](https://codeforces.com/contest/630/problem/A)**  | - [Mohamed Awad](https://www.youtube.com/watch?v=rc11-Z881Yw&t=5686s) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Again_Twenty_Five!.cpp) <br> |
+| **[Digit](https://codeforces.com/group/iEA3POa8Ps/contest/270648/problem/C)**               | - [Mohamed Awad](https://www.youtube.com/watch?v=rc11-Z881Yw&t=7457s) <br> - [Mohamed El-Sharkawy](#) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-1/Mentoring/Mohamed_Awad/Digit.cpp)                   |
 
 ---
 ## 📄 Practice Sheet
