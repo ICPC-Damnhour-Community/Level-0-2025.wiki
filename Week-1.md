@@ -4,7 +4,14 @@
 <p>This week, we will <strong>Explore</strong> the essentials of <strong>C++ programming</strong>. We’ll cover key topics such as <em>basic syntax</em>, <em>data types</em>, <em>variables</em>, <em>operators</em>, <em>input/output operations</em>, and <em>error handling</em>. <br>Be sure to utilize the resources, lectures, and practice problems provided to enhance your C++ skills effectively.</p>
 
 ---
+## 🎥 Lecture Session
+| 📝 **Topic**              | 🔗 **Link**             |
+|--------------------------------|--------------------|
+| **Recording**                  | [Watch Here](https://www.youtube.com/watch?v=ufewd45YZkU) |
+| **Codes and Solutions**        | *To be added soon* |
+| **Additional resources mentioned** |  - [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs) |
 
+---
 ## 📚 Key Resources
 
 | 📝 **Topic**                   | **Type**         | 🔗 **Link**                                                                                      |
@@ -16,16 +23,6 @@
 | **Data Types & Variables**     | 🎬 Video          | [Watch Here](https://youtu.be/ncwIeshX7Kk?si=3JdFzyBCM6SVETO0)                               |
 | **Logical Operators**          | 🎬 Video          | [Watch Here](https://youtu.be/qmHE9QISuVQ?si=2xrTYZEw1YEvGnU0)                               |
 | **Division & Modulus**         | 🎬 Video          | [Watch Here](https://youtu.be/jJVaDl_dePk?si=MojQk9i8-om8fPZz)                               |
-
----
-
-## 🎥 Lecture Session
-
-- **Recording**: [Watch Here](https://www.youtube.com/watch?v=ufewd45YZkU)
-- **Codes and Solutions**: *To be added soon*
-- **Additional resources mentioned**: 
-   - [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)
-   - [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)
 
 ---
 ## 📄 Mentoring Session
