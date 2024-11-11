@@ -6,7 +6,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 ## 🎥 Lecture Session
 | 📝 **Topic**              | 🔗 **Link**             |
 |--------------------------------|--------------------|
-| **Recording**                  | *[Watch](#)* |
+| **Recording**                  | *[Watch](https://youtu.be/4pt9xMsUqno?si=0IJ8AbnrAZWQtDYl)* |
 | **Slides**                     | *[View](https://awad1236.github.io/Session2.html)*
 | **problems**                   | [Watermelon](https://codeforces.com/problemset/problem/4/A)<br>[Katryoshka](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/G) 
 | **Codes and Solutions**        | [Challenge](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Challange.cpp) <br>[Watermelon](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Watermelon.cpp) <br> [Katryoshka](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka.cpp)<br>[Katryoshka-Haroun](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka-Haroun.cpp)<br> [Katryoshka-Abeer](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka-Abeer.cpp) <br> [Katryoshka-Abdelrahman](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka-Abdelrahman.cpp)|
@@ -18,7 +18,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | 📝 **Topic**                     | **Type**         | 🔗 **Link**                                                                                          |
 |----------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
 | **Conditions (2024 Session)**    | 🎬 Video         | [Watch Here (Condition Part to 01:20:46)](https://youtu.be/u-twOxjsLGU)                                         |
-| **Conditions (2024)**                   | 📄 Slides        | [view](https://www.canva.com/design/DAGWNGFFncQ/ZqLfhSBbiuPX620LO9KNgA/edit?utm_content=DAGWNGFFncQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)                                                                                 |
+| **Conditions (2024)**                   | 📄 Slides        | [view](#)                                                                                 |
 | **Selection**                    | 🎬 Video         | [Watch Here](https://youtu.be/xmjB7u7mHWE?si=w51IQP8lGW5XhTMU)                                      |
 
 ---
