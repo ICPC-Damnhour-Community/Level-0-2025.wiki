@@ -7,7 +7,9 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | 📝 **Topic**              | 🔗 **Link**             |
 |--------------------------------|--------------------|
 | **Recording**                  | *[Watch](#)* |
-| **Codes and Solutions**        | *To be added soon* |
+| **Slides**                     | *[View](https://awad1236.github.io/Session2.html)*
+| **problems**                   | [Watermelon](https://codeforces.com/problemset/problem/4/A)<br>[Katryoshka](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/G) 
+| **Codes and Solutions**        | [Challenge](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Challange.cpp) <br>[Watermelon](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Watermelon.cpp) <br> [Katryoshka](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka.cpp)<br>[Katryoshka-Haroun](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka-Haroun.cpp)<br> [Katryoshka-Abeer](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka-Abeer.cpp) <br> [Katryoshka-Abdelrahman](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Lecture/Codes/Katryoshka-Abdelrahman.cpp)|
 | **Additional resources mentioned** | *To be added soon* |
 
 ---
