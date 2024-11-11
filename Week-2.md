@@ -14,7 +14,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 
 ---
 ## 🎥 Lecture Session
-| Lecture Session                | Link             |
+| 📝 **Topic**              | 🔗 **Link**             |
 |--------------------------------|--------------------|
 | **Recording**                  | *To be added soon* |
 | **Codes and Solutions**        | *To be added soon* |
