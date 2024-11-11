@@ -13,12 +13,11 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | **Selection**                    | 🎬 Video         | [Watch Here](https://youtu.be/xmjB7u7mHWE?si=w51IQP8lGW5XhTMU)                                      |
 
 ---
-
-## 🎥 Lecture Session
-
-- **Recording**: *To be added soon*
-- **Codes and Solutions**: *To be added soon*
-- **Additional resources mentioned**: *To be added soon*
+| Lecture Session                | Status             |
+|--------------------------------|--------------------|
+| **Recording**                  | *To be added soon* |
+| **Codes and Solutions**        | *To be added soon* |
+| **Additional resources mentioned** | *To be added soon* |
 
 ---
 
