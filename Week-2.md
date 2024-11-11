@@ -3,7 +3,14 @@
 Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fundamental concept for making decisions in programming. By the end of the week, you'll understand how to use conditional statements like `if-else` and `switch` to control the flow of your program based on different criteria.
 
 ---
+## 🎥 Lecture Session
+| 📝 **Topic**              | 🔗 **Link**             |
+|--------------------------------|--------------------|
+| **Recording**                  | *[Watch](#)* |
+| **Codes and Solutions**        | *To be added soon* |
+| **Additional resources mentioned** | *To be added soon* |
 
+---
 ## 📚 Key Resources
 
 | 📝 **Topic**                     | **Type**         | 🔗 **Link**                                                                                          |
@@ -13,14 +20,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | **Selection**                    | 🎬 Video         | [Watch Here](https://youtu.be/xmjB7u7mHWE?si=w51IQP8lGW5XhTMU)                                      |
 
 ---
-## 🎥 Lecture Session
-| 📝 **Topic**              | 🔗 **Link**             |
-|--------------------------------|--------------------|
-| **Recording**                  | *To be added soon* |
-| **Codes and Solutions**        | *To be added soon* |
-| **Additional resources mentioned** | *To be added soon* |
 
----
 
 ## 📄 Practice Sheet
 
