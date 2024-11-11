@@ -9,7 +9,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | 📝 **Topic**                     | **Type**         | 🔗 **Link**                                                                                          |
 |----------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
 | **Conditions (2024 Session)**    | 🎬 Video         | [Watch Here (Condition Part to 01:20:46)](https://youtu.be/u-twOxjsLGU)                                         |
-| **Conditions**                   | 📄 Slides        | [view](#)                                                                                 |
+| **Conditions (2024) **                   | 📄 Slides        | [view](https://www.canva.com/design/DAGWNGFFncQ/ZqLfhSBbiuPX620LO9KNgA/edit?utm_content=DAGWNGFFncQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)                                                                                 |
 | **Selection**                    | 🎬 Video         | [Watch Here](https://youtu.be/xmjB7u7mHWE?si=w51IQP8lGW5XhTMU)                                      |
 
 ---
