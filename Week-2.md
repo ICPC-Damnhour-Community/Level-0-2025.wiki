@@ -13,7 +13,8 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | **Selection**                    | 🎬 Video         | [Watch Here](https://youtu.be/xmjB7u7mHWE?si=w51IQP8lGW5XhTMU)                                      |
 
 ---
-| Lecture Session                | Status             |
+## 🎥 Lecture Session
+| Lecture Session                | Link             |
 |--------------------------------|--------------------|
 | **Recording**                  | *To be added soon* |
 | **Codes and Solutions**        | *To be added soon* |
