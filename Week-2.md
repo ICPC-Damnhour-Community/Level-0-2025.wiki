@@ -57,7 +57,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn the **conditions** in C++, a fu
 | **W - Square Inequality**         | [Watch Solution](https://www.youtube.com/watch?v=RVBNkNbkbQM&t=1900s)                                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/W.cpp)        |
 | **X - On the Way**                | [Watch Solution](https://www.youtube.com/watch?v=RVBNkNbkbQM&t=2020s)                                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/X.cpp)        |
 | **Y - Tomorrow**                  | [Watch Solution](https://www.youtube.com/watch?v=RVBNkNbkbQM&t=2440s)                                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/Y.cpp)        |
-| **Z - Petya and Java**            | [Watch Solution](https://youtu.be)                                                                       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/Z.cpp)          |
+| **Z - Petya and Java**            | [Watch Solution](https://youtu.be/L8RDkMYY6cY?si=Np5GYE3aWbgkRnzm)                                                                       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-2/Upsolving/Z.cpp)          |
 
 ---
 
