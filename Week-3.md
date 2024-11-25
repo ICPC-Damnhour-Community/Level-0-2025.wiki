@@ -23,10 +23,10 @@ Welcome to **Week 3!** 🎉 This week, we’ll dive into **loops** in C++, a cor
 
 | 📝 **Topic**              | 🔗 **Link**                                                                 |
 |---------------------------|-----------------------------------------------------------------------------|
-| 🎬 **Recording**          | [Watch](https://youtu.be/)                                                 |
+| 🎬 **Recording**          | [Watch](https://youtu.be/5r2yCY9Xedw)                                                 |
 | 📄 **Slides**             | [View](https://icpc-damnhour-community.github.io/Level-0-2025/Week-3/Lecture/Slides.html) |
 | 🔍 **Problems**           | Coming Soon                                                                |
-| 💻 **Codes and Solutions**| [Codes] ()                                                                |
+| 💻 **Codes and Solutions**| [Codes](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Lecture/Code.cpp)                                                                |
 
 ---
 
