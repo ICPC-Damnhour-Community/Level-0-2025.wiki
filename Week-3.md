@@ -61,8 +61,8 @@ Welcome to **Week 3!** 🎉 This week, we’ll dive into **loops** in C++, a cor
 | **V - Marathon**                 | [Watch Solution](https://youtu.be/AHZsO15d4YI?si=ldjwAvWpzAxc0Jx4&t=2555)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/V.cpp)                            |
 | **W - Codeforces Checking**      | [Watch Solution](https://youtu.be/AHZsO15d4YI?si=ldjwAvWpzAxc0Jx4&t=2715)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/W.cpp)                            |
 | **X - To My Critics**            | [Watch Solution](https://youtu.be/AHZsO15d4YI?si=ldjwAvWpzAxc0Jx4&t=2940)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/X.cpp)                            |
-| **Y - Nearest Interesting Number**| [Watch Solution](https://youtu.be/AHZsO15d4YI?si=ldjwAvWpzAxc0Jx4&t=3720)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/Y.cpp)                            |
-| **Z - Three Piles of Candies**   | [Watch Solution](https://youtu.be/AHZsO15d4YI?si=ldjwAvWpzAxc0Jx4&t=4320)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/Z.cpp)                            |
+| **Y - Nearest Interesting Number**| [Watch Solution](https://youtu.be/AHZsO15d4YI?si=gPdKfspDzuZL-Cw-&t=3120)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/Y.cpp)                            |
+| **Z - Three Piles of Candies**   | [Watch Solution](https://youtu.be/AHZsO15d4YI?si=gfv8RDKGKZVZZSPF&t=3720)                                    | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Upsolving/Z.cpp)                            |
 
 ---
 
