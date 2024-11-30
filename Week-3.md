@@ -73,13 +73,13 @@ Welcome to **Week 3!** 🎉 This week, we’ll dive into **loops** in C++, a cor
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - Free Palestine** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=YM4djePwmiHb6GIm&t=0)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
-| **B - Max Donation** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=-jTNulrpBM9mQbzc&t=37)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
-| **C - Mohamed's Nice Numbers** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=c3Bbfk1figw3Ctyg&t=588)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
-| **D - Dream** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=c_BV1xrwqIiHyH_c&t=775)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
-| **E - 1948** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=UMja2iMGErcEm5xX&t=898)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
-| **F - Path to One** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=5EgiYfEbMOdl3ux5&t=1230)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
-| **G - Bananas** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=d9lTAu6D3d8sru7L&t=1520)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
+| **A - Free Palestine** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=YM4djePwmiHb6GIm&t=0)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/A.cpp) |
+| **B - Max Donation** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=-jTNulrpBM9mQbzc&t=37)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/B.cpp) |
+| **C - Mohamed's Nice Numbers** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=c3Bbfk1figw3Ctyg&t=588)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/C.cpp) |
+| **D - Dream** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=c_BV1xrwqIiHyH_c&t=775)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/D.cpp) |
+| **E - 1948** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=UMja2iMGErcEm5xX&t=898)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/E.cpp) |
+| **F - Path to One** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=5EgiYfEbMOdl3ux5&t=1230)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/F.cpp) |
+| **G - Bananas** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=d9lTAu6D3d8sru7L&t=1520)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Contest%20Upsolving/G.cpp) |
 
 
 
