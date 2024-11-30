@@ -27,8 +27,18 @@ Welcome to **Week 3!** 🎉 This week, we’ll dive into **loops** in C++, a cor
 | 📄 **Slides**             | [View](https://icpc-damnhour-community.github.io/Level-0-2025/Week-3/Lecture/Slides.html) |
 | 🔍 **Problems**           | Coming Soon                                                                |
 | 💻 **Codes and Solutions**| [Codes](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Lecture/Code.cpp)                                                                |
+---
+## 📄 Mentoring Session
+
+| 🔍 **Problem Name**         | 🎥 **Video Solution**                               | 💻 **Code Solution**                                                                                                                        |
+|-----------------------------|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| **[Circuit](https://codeforces.com/contest/2032/problem/A)** | [Mohamed Awad](https://www.youtube.com/watch?v=xVVG0vUm1DQ&t=260s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Mentoring/Circuit.cpp)             |
+| **[Hard Compare](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Z)** | [Mohamed Awad](https://www.youtube.com/watch?v=xVVG0vUm1DQ&t=3558s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Mentoring/Hard_Compare.cpp)          |
+| **[Wet Shark and Odd and Even](https://codeforces.com/contest/621/problem/A)** | [Mohamed Awad](https://www.youtube.com/watch?v=xVVG0vUm1DQ&t=5362s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Mentoring/Wet_Shark_and_Odd_and_Even.cpp) <br> |
+| **[Lucky Counting](https://codeforces.com/group/wv1fh7JDiR/contest/510060/problem/B)** | [Mohamed Awad](https://www.youtube.com/watch?v=xVVG0vUm1DQ&t=7778s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-3/Mentoring/Lucky_Counting.cpp)                   |
 
 ---
+
 
 ## 📄 Practice Sheet
 
