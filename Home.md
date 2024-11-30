@@ -8,10 +8,9 @@ Welcome to the **Level 0 - 2025 Training**! This platform will guide you through
 
 - **Vjudge Groups:**  
    - [Join Sheets Group](https://vjudge.net/group/public_level_0_training?r=RSXIyvT0xHGoragHUHjg)  
-   - [Join Contests Group (Not Yet)](#)
 
 - **Codeforces:**  
-   - [Link to Codeforces](https://codeforces.com/)  
+   - [Join Contests Group](https://codeforces.com/group/SnfUB5k8OZ/contests)  
 
 - **YouTube Channel:**  
    - [Link to YouTube Playlists](https://www.youtube.com/@ICPCDMU/playlists)
