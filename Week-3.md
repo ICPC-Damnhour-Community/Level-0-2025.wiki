@@ -66,6 +66,17 @@ Welcome to **Week 3!** 🎉 This week, we’ll dive into **loops** in C++, a cor
 
 ---
 
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/570357)
+
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|---------|-------------------------------------------------|-------------------------------------------------------------------------------|
+| **A - Free Palestine** | [Watch Solution](https://youtu.be/nPdXdALSrIg?si=YM4djePwmiHb6GIm&t=0)          | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/) |
+
+
+---
 ## 💬 Community Support
 
 For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
