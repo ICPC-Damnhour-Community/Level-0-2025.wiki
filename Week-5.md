@@ -1,12 +1,10 @@
-# **Functions and Recursion**
+# **Functions**
 
-Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** and **recursion** in C++, essential tools for writing clean and efficient programs. By the end, you'll learn how to define and use functions, leverage built-in functions, and master the concept of recursion. Let’s get started! 🚀
+Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** in C++, essential tools for writing clean and efficient programs. By the end, you'll learn how to define and use functions, leverage built-in functions. Let’s get started! 🚀
 
 ---
 
 ## 📝 **What Will We Learn This Week?**
-
-### **Functions** 🛠
 
 - 🌱 Learn how to define **functions** in **C++**, understand their purpose, and how they make programming more organized and reusable. 
 - 💡 Discover how to:
