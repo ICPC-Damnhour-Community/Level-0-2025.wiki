@@ -17,7 +17,6 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** and **recur
   - Built-in functions save significant effort by providing ready-made solutions.
   - They enhance code speed and brevity, allowing you to focus on more complex problems.
 
----
 
 ### 📚 **Resources**
 
@@ -54,8 +53,6 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** and **recur
     - Practicing this will help you better understand recursion and trace it effectively.
   - 🚫 Avoid relying on debuggers to trace recursive calls, as this is considered a poor habit.
     - 📝 Instead, analyze recursion transitions and base cases on paper for deeper understanding.
-
----
 
 ### 📚 **Resources** 
 
