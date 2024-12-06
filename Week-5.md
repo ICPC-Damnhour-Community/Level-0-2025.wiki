@@ -1,6 +1,6 @@
 # **Functions and Recursion**
 
-Welcome to **Week 5!** 🎉 This week, we’ll dive into **functions** and **recursion** in C++, essential concepts that form the backbone of clean and efficient programming. By the end of this week, you'll gain a strong foundation in defining and using **functions**, mastering **built-in functions**, and understanding the powerful concept of **recursion**. Let’s get started! 🚀
+Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** and **recursion** in C++, essential tools for writing clean and efficient programs. By the end, you'll learn how to define and use functions, leverage built-in functions, and master the concept of recursion. Let’s get started! 🚀
 
 ---
 
