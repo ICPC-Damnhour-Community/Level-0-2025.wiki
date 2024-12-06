@@ -32,7 +32,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 | [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-2)                  | *Conditions: If-Else, Switch*|
 | [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-3)                  | *Loops: For, While, Do-while.*                                                                            |
 | [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-4)                  | *Arrays: 1D, 2D, and 3D arrays.*                                                                               |
-| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-5)                  | *Functions: Creating and using functions, Built-in Functions, Char Arrays, and Strings Functions.* |
+| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-5)                  | *Functions: Creating and using functions, Built-in Functions.* |
 | [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-6)                  | *Char Arrays, and Strings Functions.* |
 | [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-7)                  | *Complexity Analysis, and Recursion.* |
 | [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-8)                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
