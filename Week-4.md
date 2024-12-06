@@ -35,14 +35,38 @@ Welcome to **Week 4!** 🎉 This week, we’ll explore **arrays** in C++, a fund
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/678110)
 - **Problems**:
 
-| 🔍 **Problem Name**              | 🎥 **Video Solution**                                                                                          | 💻 **Code Solution**                                                                                                          |
-|----------------------------------|--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| **A - Title** | [Watch Solution](https://youtu.be/)                                                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/A.cpp)                            |
-| **B - Title**                    | [Watch Solution](https://youtu.be/5)                                                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/B.cpp)                            |
-| **C - Title**                   | [Watch Solution](https://youtu.be/)                                                       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/C.cpp)                            |
+| 🔍 **Problem Name**                  | 🎥 **Video Solution**                                                                  | 💻 **Code Solution**                                                                                                     |
+|--------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| **A - Print Sub-Array**              | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=0s)                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/A.cpp)                          |
+| **B - Maximum in Table**             | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=725s)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/B.cpp)                          |
+| **C - Army**                         | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=1688s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/C.cpp)                          |
+| **D - Beautiful Matrix**             | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=2680s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/D.cpp)                          |
+| **E - Next Round**                   | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=3890s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/E.cpp)                          |
+| **F - Two Arrays And Swaps**         | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=4499s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/F.cpp)                          |
+| **G - Bad Prices**                   | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=5650s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/G.cpp)                          |
+| **H - Magnets**                      | [Watch Solution](https://www.youtube.com/watch?v=M1GrvB2ucqw&t=6545s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/H.cpp)                          |
+| **I - Arrival of the General**       | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=111s)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/I.cpp)                          |
+| **J - Shaass and Oskols**            | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=1373s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/J.cpp)                          |
+| **K - Box of Bricks**                | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=2284s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/K.cpp)                          |
+| **L - Vanya and Fence**              | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=3168s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/L.cpp)                          |
+| **M - Anton and Danik**              | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=3597s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/M.cpp)                          |
+| **N - Team**                         | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=3980s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/N.cpp)                          |
+| **O - Stones on the Table**          | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=4363s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/O.cpp)                          |
+| **P - Games**                        | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=4735s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/P.cpp)                          |
+| **Q - Word Capitalization**          | [Watch Solution](https://www.youtube.com/watch?v=KG2l5avrg0U&t=5718s)                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/Q.cpp)                          |
+| **R - Police Recruits**              | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/R.cpp)                          |
+| **S - Buy a Shovel**                 | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/S.cpp)                          |
+| **T - Bear and Big Brother**         | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/T.cpp)                          |
+| **U - Escalator Conversations**      | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/U.cpp)                          |
+| **V - Array Coloring**               | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/V.cpp)                          |
+| **W - How Much Does Daytona Cost?**  | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/W.cpp)                          |
+| **X - Aleksa and Stack**             | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/X.cpp)                          |
+| **Y - Morning**                      | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/Y.cpp)                          |
+| **Z - Three Threadlets**             | Coming Soon                                                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Upsolving/Z.cpp)                          |
+
 ---
 
 ## 💬 Community Support
