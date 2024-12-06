@@ -28,8 +28,8 @@ Welcome to **Week 5!** 🎉 This week, we’ll dive into **functions** and **rec
 | **Functions 2 - Practice**              | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=ksh0QLTaWt0)                                    |
 | **Functions 3 - Homework**              | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=Lu3z4rfU-2s)                                    |
 | **Built-In Functions `<algorithm>`**    | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=ZIYx0mmxuxs)                                    |
-| **Cpp Reference: Functions**            | 📄 Article       | [📖 Read Here](https://cplusplus.com/doc/tutorial/functions/)                                  |
-| **Cpp Reference: Built-In Functions**   | 📄 Article       | [📖 Read Here](https://cplusplus.com/reference/algorithm/)                                     |
+| **Cpp Reference: Functions**            | 📄 Article       | [Read Here](https://cplusplus.com/doc/tutorial/functions/)                                  |
+| **Cpp Reference: Built-In Functions**   | 📄 Article       | [Read Here](https://cplusplus.com/reference/algorithm/)                                     |
 
 ---
 
@@ -64,5 +64,5 @@ Welcome to **Week 5!** 🎉 This week, we’ll dive into **functions** and **rec
 | **Recursion (2024 Session)**          | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=xyO4YQhzPDY) [To 35:01]                         |
 | **Recursive Functions 1 - Intro**     | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=ZlyYQqYj2W8)                                    |
 | **Recursive Functions 2 - Homework**  | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=OUxtZa4jyq4)                                    |
-| **An Introduction to Recursion - Pt 1** | 📄 Article       | [📖 Read Here](https://www.topcoder.com/thrive/articles/An%20Introduction%20to%20Recursion%20Part%20One) |
-| **An Introduction to Recursion - Pt 2** | 📄 Article       | [📖 Read Here](https://www.topcoder.com/thrive/articles/An%20Introduction%20to%20Recursion%20Part%20Two) |
+| **An Introduction to Recursion - Pt 1** | 📄 Article       | [Read Here](https://www.topcoder.com/thrive/articles/An%20Introduction%20to%20Recursion%20Part%20One) |
+| **An Introduction to Recursion - Pt 2** | 📄 Article       | [Read Here](https://www.topcoder.com/thrive/articles/An%20Introduction%20to%20Recursion%20Part%20Two) |
