@@ -69,6 +69,23 @@ Welcome to **Week 4!** 🎉 This week, we’ll explore **arrays** in C++, a fund
 
 ---
 
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/571609)
+
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|---------|-------------------------------------------------|-------------------------------------------------------------------------------|
+| **A - [Gon’s Perfect Fighting Strategy](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/A)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=DZDVq4NbvUv31hJL)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/A.cpp) |
+| **B - [Gon and Killua’s Guaranteed Win](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/B)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=ErbHe7sC8foKnuTw&t=214)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/B.cpp) |
+| **C - [Killua’s Lake Adventure](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/C)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=iUEGPEB87XKni2nI&t=689)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/C.cpp) |
+| **D - [Gon and Killua’s Problemset Balance](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/D)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=gyXaqG3rexfbXCWm&t=760)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/D.cpp) |
+| **E - [Hisoka and triangle](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/E)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=kr7G-KukgWgLXfzw&t=957)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/E.cpp) |
+| **F - [kurapika's revenge](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/F)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=wbDDGeI5wTu3Ip9d&t=1009)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/F.cpp) |
+| **G - [Zoldyck Family](https://codeforces.com/group/SnfUB5k8OZ/contest/571609/problem/G)** | [Watch Solution](https://youtu.be/lTnlsVxqBd0?si=00WFApnGx_yro1f3&t=1189)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-4/Contest%20Upsolving/G.cpp) |
+
+---
+
 ## 💬 Community Support
 
 For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
