@@ -16,7 +16,7 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** in C++, ess
   - They enhance code speed and brevity, allowing you to focus on more complex problems.
 
 
-### 📚 **Resources**
+## 📚 **Resources**
 
 | 📝 **Topic**                            | **Type**         | 🔗 **Link**                                                                                     |
 |-----------------------------------------|------------------|------------------------------------------------------------------------------------------------|
@@ -29,4 +29,45 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** in C++, ess
 | **Cpp Reference: Built-In Functions**   | 📄 Article       | [Read Here](https://cplusplus.com/reference/algorithm/)                                     |
 
 ---
+## 🎥 Lecture Session
+
+| 📝 **Topic**              | 🔗 **Link**                                                                 |
+|---------------------------|-----------------------------------------------------------------------------|
+| 🎬 **Recording**          | [Watch](https://youtu.be/)                                                 |
+| 📄 **Slides**             | [View](https://icpc-damnhour-community.github.io/Level-0-2025/Week-5/Lecture/Slides.html) |
+| 🔍 **Problems**           | Coming Soon                                                                |
+| 💻 **Codes and Solutions**| [Codes](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Lecture/)                                                                |
+
+---
+
+## 📄 Practice Sheet
+
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/)
+- **Problems**:
+
+| 🔍 **Problem Name**                  | 🎥 **Video Solution**                                                                  | 💻 **Code Solution**                                                                                                     |
+|--------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| **A - Print Sub-Array**              | [Watch Solution](https://www.youtube.com/)                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Upsolving/A.cpp)                          |
+| **B - Maximum in Table**             | [Watch Solution](https://www.youtube.com/)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Upsolving/B.cpp)                          |
+
+---
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/)
+
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|---------|-------------------------------------------------|-------------------------------------------------------------------------------|
+| **A - [](https://codeforces.com/group/SnfUB5k8OZ/contest/)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest%20Upsolving/B.cpp) |
+
+---
+
+## 💬 Community Support
+
+For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
+
+---
+
+✨ **Good luck, and have a great week!** 🎉
 
