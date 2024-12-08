@@ -54,8 +54,7 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** in C++, ess
 
 ## 🏆 Weekly Contest
 - **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/)
-
-### 📝 Problems Overview
+- **Problems Overview:**
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
