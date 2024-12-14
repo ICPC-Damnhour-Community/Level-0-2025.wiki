@@ -71,7 +71,13 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** in C++, ess
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - [](https://codeforces.com/group/SnfUB5k8OZ/contest/)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest%20Upsolving/B.cpp) |
+| **A - Level 0 - Traning**                | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=FeZKoDcT3iwTGUEY)                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemA.cpp)                          |
+| **B - Recurring Challenges**                    | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=YHFqhSzfMtrrvIcS&t=164)                  | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemB.cpp)                          |
+| **C - Parity Puzzle**                       | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=0yvB0m1UP64NI2kE&t=1105)                  | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemC.cpp)                          |
+| **D - Round Number Representation**                   | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=8wPud-bCDqgITv0E&t=1779)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemD.cpp)                          |
+| **E - Sakr and Hagag**                 | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=PYW9aGTM9CF2ITqd&t=2661)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemE.cpp)                          |
+| **F - Ahmed and Digits** | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=J4J9aZpb34uMmR1P&t=3329)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemF.cpp)                          |
+| **G - Ammar's Task**            | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=ZfJTFh0Q3vctiRj6&t=4331)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemG.cpp)                          |
 
 ---
 
