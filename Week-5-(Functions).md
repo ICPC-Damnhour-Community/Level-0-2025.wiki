@@ -71,7 +71,7 @@ Welcome to **Week 5!** 🎉 This week, we’ll explore **functions** in C++, ess
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - Level 0 - Traning**                | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=FeZKoDcT3iwTGUEY)                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemA.cpp)                          |
+| **A - Level 0 - Traning**                | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=kRCPPtJmx5WbZr6v&t=8)                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemA.cpp)                          |
 | **B - Recurring Challenges**                    | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=YHFqhSzfMtrrvIcS&t=164)                  | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemB.cpp)                          |
 | **C - Parity Puzzle**                       | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=0yvB0m1UP64NI2kE&t=1105)                  | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemC.cpp)                          |
 | **D - Round Number Representation**                   | [Watch Solution](https://youtu.be/nu4TGAkglxA?si=8wPud-bCDqgITv0E&t=1779)                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/ProblemD.cpp)                          |
