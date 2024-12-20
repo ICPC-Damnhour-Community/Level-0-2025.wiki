@@ -29,12 +29,28 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/679294)
-- **Problems**:
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/680879)
 
-| 🔍 **Problem Name**                  | 🎥 **Video Solution**                                                                  | 💻 **Code Solution**                                                                                                     |
-|--------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| **A -**                | [Watch Solution](https://www.youtube.com/watch?v=giODSyJaslI&t=85s)                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/A.cpp)                          |
+### **Problems**
+
+| 🔍 **Problem Name**                  | 🎥 **Video Solution**                                                                                           | 💻 **Code Solution**                                                                                                    |
+|--------------------------------------|----------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| **A - Let's use Getline**            | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=0s)                                             | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/A.cpp)                         |
+| **B - String Functions**             | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=230s)                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/B.cpp)                         |
+| **C - Word Capitalization**          | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=1427s)                                          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/C.cpp)                         |
+| **D - Way Too Long Words**           | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=1558s)                                          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/D.cpp)                         |
+| **E - Max Subsequence**              | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=1914s)                                          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/E.cpp)                         |
+| **F - Short Substrings**             | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=2293s)                                          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/F.cpp)                         |
+| **G - Stones on the Table**          | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=2880s)                                          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/G.cpp)                         |
+| **H - Anton and Letters**            | [Watch Solution](https://www.youtube.com/watch?v=BSSe88_n-UY&t=3097s)                                          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/H.cpp)                         |
+| **I - Palindrome with leading zeros**| [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=0s)                                                   | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/I.cpp)                         |
+| **J - Good Number**                  | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=623s)                                                 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/J.cpp)                         |
+| **K - Pangram**                      | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=1455s)                                                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/K.cpp)                         |
+| **L - Chewbaсca and Number**         | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=2006s)                                                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/L.cpp)                         |
+| **M - Reverse String**               | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=2690s)                                                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/M.cpp)                         |
+| **N - Diverse Strings**              | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=4563s)                                                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/N.cpp)                         |
+| **O - Line Breaks**                  | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=5002s)                                                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/O.cpp)                         |
+| **P - Replace Character**            | [Watch Solution](https://www.youtube.com/watch?v=ttttt&t=5416s)                                                | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Upsolving/P.cpp)                         |
 
 ---
 
