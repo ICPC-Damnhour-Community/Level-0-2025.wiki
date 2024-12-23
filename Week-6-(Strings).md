@@ -60,7 +60,8 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - [Mustafa's Study Plan](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/A)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/A)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Qy6-dGqskQbYIGS_&t=30)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/A.cpp) |
+
+| **A - [Mustafa's Study Plan](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/A)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Qy6-dGqskQbYIGS_&t=30)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/A.cpp) |
 | **B - [Don't lose your skills!](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/B)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=fpBnIEAO99j9V_zc&t=1410)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/B.cpp) |
 | **C - [Fake Account](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/C)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/C)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=33BzFdqdBAzpKy5F)            | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/C.cpp) |
 | **D - [Omnia's Task](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/D)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/D)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=YuCtgA1SM5bDtoBp&t=2235)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/D.cpp) |
