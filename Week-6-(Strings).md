@@ -60,15 +60,12 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-
-| **A - [Mustafa's Study Plan](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/A)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Qy6-dGqskQbYIGS_&t=30)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/A.cpp) |
-| **B - [Don't lose your skills!](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/B)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=fpBnIEAO99j9V_zc&t=1410)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/B.cpp) |
-| **C - [Fake Account](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/C)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/C)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=33BzFdqdBAzpKy5F)            | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/C.cpp) |
-| **D - [Omnia's Task](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/D)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/D)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=YuCtgA1SM5bDtoBp&t=2235)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/D.cpp) |
-| **E - [Keep Solving, Stay Strong (https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/E)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/E)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=tBhgSJ_xHWIkxuP8&t=2739)     |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/E.cpp) |
-| **F - [Ahmed and string](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/F)](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/F)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Ppwf4TiuGuAkYMX4&t=3030)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/F.cpp) |
-
-
+| **A - [Mustafa's Study Plan](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/A)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Qy6-dGqskQbYIGS_&t=30)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Contest-Upsolving/A.cpp) |
+| **B - [Don't lose your skills!](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/B)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=qwl1hovWj1X6vqC_&t=1410)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Contest%20Upsolving/B.cpp) |
+| **C - [Fake Account](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/C)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=ad3tl45o0Tp1oIlg&t=1650)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Contest%20Upsolving/C.cpp) |
+| **D - [Omnia's Task](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/D)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Y071dC8XyyO9CrVQ&t=2235)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Contest%20Upsolving/D.cpp) |
+| **E - [Keep Solving, Stay Strong](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/E)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=2amq3DD_mzKmweYL&t=2734)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Contest%20Upsolving/E.cpp) |
+| **F - [Ahmed and string](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/F)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=A-3eHyKw_HCF8vgt&t=3031)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-6/Contest%20Upsolving/F.cpp) |
 ---
 
 ## 💬 Community Support
