@@ -55,17 +55,17 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 ---
 
 ## 🏆 Weekly Contest
-- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/)
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)
 - **Problems Overview:**
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Qy6-dGqskQbYIGS_&t=30)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/A.cpp) |
-| **B - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=fpBnIEAO99j9V_zc&t=1410)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/B.cpp) |
-| **C - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=33BzFdqdBAzpKy5F)            | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/C.cpp) |
-| **D - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=YuCtgA1SM5bDtoBp&t=2235)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/D.cpp) |
-| **E - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=tBhgSJ_xHWIkxuP8&t=2739)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/E.cpp) |
-| **F - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Ppwf4TiuGuAkYMX4&t=3030)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/F.cpp) |
+| **A - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/A)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Qy6-dGqskQbYIGS_&t=30)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/A.cpp) |
+| **B - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/B)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=fpBnIEAO99j9V_zc&t=1410)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/B.cpp) |
+| **C - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/C)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=33BzFdqdBAzpKy5F)            | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/C.cpp) |
+| **D - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/D)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=YuCtgA1SM5bDtoBp&t=2235)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/D.cpp) |
+| **E - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/E)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=tBhgSJ_xHWIkxuP8&t=2739)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/E.cpp) |
+| **F - [](https://codeforces.com/group/SnfUB5k8OZ/contest/575017/problem/F)** | [Watch Solution](https://youtu.be/E0Bit9NdKKI?si=Ppwf4TiuGuAkYMX4&t=3030)     | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-5/Contest-Upsolving/F.cpp) |
 
 
 ---
