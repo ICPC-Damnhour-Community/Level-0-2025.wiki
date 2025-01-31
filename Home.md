@@ -34,10 +34,11 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 | [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-4-(Arrays))                  | *Arrays: 1D, 2D, and 3D arrays.*                                                                               |
 | [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-5-(Functions))                  | *Functions: Creating and using functions, Built-in Functions.* |
 | [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-6-(Strings))                  | *Char Arrays, and Strings Functions.* |
-| [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-7)                  | *Complexity Analysis, and Recursion.* |
-| [**Week 8**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-8)                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
-| [**Week 9**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-9)                  |  *STL1: Vector, Pair, and Stack, Queue with implementation.*    |
-| [**Week 10**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-10)                  |  *STL3: Priority Queue, Deque, Set, Map.*    |
+| [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-7-(Phase-2-Qualification))                  | *Revision for Phase 2 Qualification Contest* |
+| [**Week 8**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-8)                  | *Complexity Analysis, and Recursion.* |
+| [**Week 9**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-9)                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
+| [**Week 10**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-10)                  |  *STL1: Vector, Pair, and Stack, Queue with implementation.*    |
+| [**Week 11**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-11)                  |  *STL3: Priority Queue, Deque, Set, Map.*    |
 ---
 
 ## 📖 How to Use This Wiki
