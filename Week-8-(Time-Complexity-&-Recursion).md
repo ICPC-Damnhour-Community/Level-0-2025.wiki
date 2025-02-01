@@ -21,8 +21,8 @@ Welcome to Week 8! 🎉 This week, we will focus on two fundamental topics in al
 | **Recursion (2024 Session)**            | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=xyO4YQhzPDY) [To 35:01]                                |
 | **Recursive Functions 1 - Intro**              | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=ZlyYQqYj2W8)                                    |
 | **Recursion**              | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=hyk46UmJPS4)                                    |
-| **An Introduction to Recursion - Pt 1**            | 📄 Article       | [Read Here](https://www.topcoder.com/thrive/articles/An%20Introduction%20to%20Recursion%20Part%20One)                                  |
-| **An Introduction to Recursion - Pt 2**            | 📄 Article       | [Read Here](https://www.topcoder.com/thrive/articles/An%20Introduction%20to%20Recursion%20Part%20Two)                                  |
+| **Recursion resources list**            | More       | [View](https://youkn0wwho.academy/topic-list/recursion)                                  |
+
 
 ---
 
