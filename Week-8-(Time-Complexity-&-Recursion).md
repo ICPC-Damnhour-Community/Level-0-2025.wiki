@@ -31,7 +31,7 @@ Welcome to Week 8! 🎉 This week, we will focus on two fundamental topics in al
 | 📝 **Topic**              | 🔗 **Link**                                                                 |
 |---------------------------|-----------------------------------------------------------------------------|
 | 🎬 **Recording**          | [Watch](https://youtu.be/)                                                 |
-| 📄 **Slides**             | [View](https://icpc-damnhour-community.github.io/Level-0-2025/Week-8/Lecture/Slides.html) |
+| 📄 **Slides**             | [View](https://icpc-damnhour-community.github.io/Level-0-2025/week-8/Lecture/Slides.html) |
 | 🔍 **Problems**           | Coming Soon                                                                |
 | 💻 **Codes and Solutions**| [Codes](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Lecture/)                                                                |
 
