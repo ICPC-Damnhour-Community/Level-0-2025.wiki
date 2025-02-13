@@ -39,14 +39,29 @@ Welcome to Week 8! 🎉 This week, we will focus on two fundamental topics in al
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/691301)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/693258)
 
 ### **Problems**
-
 | 🔍 **Problem Name**                  | 🎥 **Video Solution**                                                                                           | 💻 **Code Solution**                                                                                                    |
 |--------------------------------------|----------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| **A -**            | [Watch Solution](https://www.youtube.com/watch?v=)                                             | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/A.cpp)                         |
-| **B -**             | [Watch Solution](https://www.youtube.com/watch?v=)                                           | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/B.cpp)                         |
+| **A - A Case of the Zeros and Ones** | [Watch Solution](https://www.youtube.com/watch?v=8c2dQNPwE9Y&t=246)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/A.cpp)                         |
+| **B - Tricky Sum**                   | [Watch Solution](https://www.youtube.com/watch?v=8c2dQNPwE9Y&t=1343)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/B.cpp)                         |
+| **C - Replacing Elements**           | [Watch Solution](https://www.youtube.com/watch?v=8c2dQNPwE9Y&t=2112)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/C.cpp)                         |
+| **D - MEX and Array**                | [Watch Solution](https://www.youtube.com/watch?v=8c2dQNPwE9Y&t=2775)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/D.cpp)                         |
+| **E - Kill the Monster**             | [Watch Solution](https://www.youtube.com/watch?v=8c2dQNPwE9Y&t=4139)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/E.cpp)                         |
+| **F - Meme Problem**                 | [Watch Solution](https://www.youtube.com/watch?v=8c2dQNPwE9Y&t=4960)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/F.cpp)                         |
+| **G - Postcard**                     | [Watch Solution](https://www.youtube.com/watch?v=)                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/G.cpp)                         |
+| **H - Elephant**                     | [Watch Solution](https://www.youtube.com/watch?v=)                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/H.cpp)                         |
+| **I - Game 23**                      | [Watch Solution](https://www.youtube.com/watch?v=)                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/I.cpp)                         |
+| **J - Hello Recursion**              | [Watch Solution](https://www.youtube.com/watch?v=)                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/J.cpp)                         |
+| **K - Recursion: Fibonacci Numbers** | [Watch Solution](https://www.youtube.com/watch?v=)                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/K.cpp)                         |
+| **L - Special Fibonacci**            | [Watch Solution](https://www.youtube.com/watch?v=)                        | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/L.cpp)                         |
+| **M - Recursive Digit Sum**          | [Watch Solution](https://www.youtube.com/watch?v=Nog15faaazo&t=0)         | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/M.cpp)                         |
+| **N - Orthogonality**                | [Watch Solution](https://www.youtube.com/watch?v=Nog15faaazo&t=570)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/N.cpp)                         |
+| **O - Magic 3**                      | [Watch Solution](https://www.youtube.com/watch?v=Nog15faaazo&t=854)       | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/O.cpp)                         |
+| **P - Reverse and Add**              | [Watch Solution](https://www.youtube.com/watch?v=Nog15faaazo&t=1330)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/P.cpp)                         |
+| **Q - Savings**                      | [Watch Solution](https://www.youtube.com/watch?v=Nog15faaazo&t=1950)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/Q.cpp)                         |
+| **R - Truckloads**                   | [Watch Solution](https://www.youtube.com/watch?v=Nog15faaazo&t=2410)      | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Upsolving/R.cpp)                         |
 
 ---
 
