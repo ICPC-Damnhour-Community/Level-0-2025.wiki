@@ -16,6 +16,7 @@ Welcome to Week 9! 🎉 This week, we will focus on **Object-Oriented Programmin
 | 📝 **Topic**                            | **Type**         | 🔗 **Link**                                                                                     |
 |-----------------------------------------|------------------|------------------------------------------------------------------------------------------------|
 | **Intro to OOP (2024 Session)**            | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=TtBi7k--rR0) [until 01:07]                             |
+| **Pointers and Memory Allocation (2024 Session)**            | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=NtksOSEMQac)                           |
 | **C++ Object-Oriented Design and Programming**              | 🎬 Playlist         | [▶ Watch Here](https://youtube.com/playlist?list=PLPt2dINI2MIbMba7tpx3qvmgOsDlpITwG&si=NsXFBr8n9WeaFbJq)                                    |
 | **Pointers in C/ C++**              | 🎬 Playlist         | [▶ Watch Here](https://youtube.com/playlist?list=PL2_aWCzGMAwLZp6LMUKI3cc7pgGsasm2_&si=E_kMUweaomhQ2qB2)                                    |
 
