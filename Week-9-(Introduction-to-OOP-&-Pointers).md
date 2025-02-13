@@ -1,6 +1,6 @@
 # **Introduction to OOP & Pointers**
 
-Welcome to Week 9! 🎉 This week, we will focus on **Object-Oriented Programming (OOP) and Pointers**. Understanding OOP is essential for designing efficient and scalable programs, while pointers help in memory management and optimization, especially in **C/C++**. This knowledge will provide a solid foundation for implementing **data structures** and using them efficiently in problem-solving. By the end of this week, you should be able to write OOP-based code and use pointers effectively. Let’s get started! 🚀
+Welcome to Week 9! 🎉 This week, we will focus on **Object-Oriented Programming (OOP) and Pointers**. Understanding OOP is essential for designing efficient and scalable programs, while pointers help in memory management and optimization, especially in **C/C++**. This knowledge will provide a solid foundation for implementing **data structures** and using them efficiently in problem-solving. By the end of this week, you should be able to **use these concepts** and solve problems efficiently. Let’s get started! 🚀
 
 ---
 
