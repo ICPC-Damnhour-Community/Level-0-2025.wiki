@@ -65,14 +65,23 @@ Welcome to Week 8! 🎉 This week, we will focus on two fundamental topics in al
 
 ---
 
-## 🏆 Weekly Contest
-- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/)
-- **Problems Overview:**
 
-| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
-|---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - [](https://codeforces.com/group/SnfUB5k8OZ/contest/)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Contest-Upsolving/A.cpp) |
-| **B - [](https://codeforces.com/group/SnfUB5k8OZ/contest/)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-8/Contest-Upsolving/B.cpp) |
+## 🏆 Weekly Contest  
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/588512)  
+- **Problems Overview:**  
+
+| 🔍 Problem | 🎥 Video Tutorial | 🔗 Code Solution |
+|------------|------------------|------------------|
+| **A - [Next Prime](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/A)** |  [Watch Solution](https://www.youtube.com/watch?v=s7lIE5ZX6oM&t=1435s)| [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/Next_Prime.cpp) |
+| **B - [Distinct Strings](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/B)** | [Watch Solution](https://www.youtube.com/watch?v=s7lIE5ZX6oM&t=1820s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/Distinct_Strings.cpp) |
+| **C - [The Drink](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/C)** | [Watch Solution](https://youtu.be/YxlA0IU_JwE?si=IcoTvrMuhC5pg1hJ) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/The_Drink.cpp) |
+| **D - [Cookie Puzzle](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/D)** | [Watch Solution](https://youtu.be/YxlA0IU_JwE?si=IcoTvrMuhC5pg1hJ) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/Cookie_Puzzle.cpp) |
+| **E - [Challenge](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/E)** | [Watch Solution](https://www.youtube.com/watch?v=s7lIE5ZX6oM&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/Challenge.cpp) |
+| **F - [The Alternating Sum](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/F)** | [Watch Solution](https://youtu.be/W2n6JAwdsB4?si=fvu3qToR-RKQCwqq) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/The_Alternating_Sum.cpp) |
+| **G - [The Score Maximization](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/G)** | [Watch Solution](https://www.youtube.com/watch?v=s7lIE5ZX6oM&t=1005s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/The_Score_Maximization.cpp) |
+| **H - [Cyclic Shifts](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/H)** | [Watch Solution](https://youtu.be/8a8A3AZJ9uo?si=SQNjagZ6Jy4YWzrb) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/Cyclic_Shifts.cpp) |
+| **I - [Rotated String](https://codeforces.com/group/SnfUB5k8OZ/contest/588512/problem/I)** | [Watch Solution](https://youtu.be/YxlA0IU_JwE?si=IcoTvrMuhC5pg1hJ) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-8/Contest-Upsolving/Rotated_String.cpp) |
+
 
 ---
 
