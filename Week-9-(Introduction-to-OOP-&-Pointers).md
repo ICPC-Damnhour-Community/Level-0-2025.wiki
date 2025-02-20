@@ -43,19 +43,19 @@ Welcome to Week 9! 🎉 This week, we will focus on **Object-Oriented Programmin
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |----------------------|----------------------|----------------------|
-| **A -** Where's the Bishop? | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=55s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/A.cpp) |
-| **B -** The Clock | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=1401s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/B.cpp) |
-| **C -** Short Sort | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=3337s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/C.cpp) |
-| **D -** Good Kid | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=3701s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/D.cpp) |
-| **E -** Target Practice | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=4155s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/E.cpp) |
-| **F -** Arranging Cats | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/F.cpp) |
-| **G -** Sending Messages | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/G.cpp) |
-| **H -** Rudolf and the Ticket | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/H.cpp) |
-| **I -** Rudolf and the Ugly String | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/I.cpp) |
-| **J -** Gorilla and Permutation | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/J.cpp) |
-| **K -** Angry Monk | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=860s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/K.cpp) |
-| **L -** Only Pluses | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=1910s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/L.cpp) |
-| **M -** Hard Problem | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=2240s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/week-9/Upsolving/M.cpp) |
+| **A -** Where's the Bishop? | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=55s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/A.cpp) |
+| **B -** The Clock | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=1401s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/B.cpp) |
+| **C -** Short Sort | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=3337s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/C.cpp) |
+| **D -** Good Kid | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=3701s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/D.cpp) |
+| **E -** Target Practice | [Watch Solution](https://www.youtube.com/watch?v=y4E-IHuKch0&t=4155s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/E.cpp) |
+| **F -** Arranging Cats | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/F.cpp) |
+| **G -** Sending Messages | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/G.cpp) |
+| **H -** Rudolf and the Ticket | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/H.cpp) |
+| **I -** Rudolf and the Ugly String | [Watch Solution](https://www.youtube.com/watch?) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/I.cpp) |
+| **J -** Gorilla and Permutation | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=0s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/J.cpp) |
+| **K -** Angry Monk | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=860s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/K.cpp) |
+| **L -** Only Pluses | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=1910s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/L.cpp) |
+| **M -** Hard Problem | [Watch Solution](https://www.youtube.com/watch?v=1RWr9WbafE4&t=2240s) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-9/Upsolving/M.cpp) |
 
 
 ---
