@@ -9,10 +9,10 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 
 | 📝 **Topic**                            | **Type**         | 🔗 **Link**                                                                                     |
 |-----------------------------------------|------------------|------------------------------------------------------------------------------------------------|
+| **STL: Vector & Pair (2024 Session)**               | 🎬 Video         | [▶ Watch Here](https://youtu.be/HtdYBJ2JwAk?si=uRDaG_58sZqEhOml&t=2850)                        |
 | **Vector Implementation (2024 Session)**  | 🎬 Video         | ▶ Watch Here (Not Yet)                                                           |
-| **STL: Vector and Pairs (2024 Session)**               | 🎬 Video         | [▶ Watch Here](https://youtu.be/HtdYBJ2JwAk?si=uRDaG_58sZqEhOml&t=2850)                        |
+| **STL: Vector & Pair **                 | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=KAS83uXf_8s) [00:00 -> 19:19] & [20:51 -> 23:18] |
 | **Data Structure (Vector 1 to 5)**    | 🎬 Playlist      | [▶ Watch Here](https://www.youtube.com/watch?v=wgLnBBreDik&list=PLPt2dINI2MIakv7o9fNNV1yIt9Hr6jXCA&index=3) |
-| **STL (Vector & Pair)**                 | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=KAS83uXf_8s) [00:00 -> 19:19] & [20:51 -> 23:18] |
 | **Read (Vector, Pairs, Iterators)**     | 📄 Article       | [Read Here](https://www.topcoder.com/thrive/articles/Power%20up%20C++%20with%20the%20Standard%20Template%20Library%20Part%20One) |
 | **Read (Intro to Data Structures)**     | 📄 Article       | [Read Here](https://usaco.guide/bronze/intro-ds?lang=cpp)                                      |
 | **Array**                    | 📖 Documentation | [Explore Here](https://cplusplus.com/reference/array/array/)                             |
