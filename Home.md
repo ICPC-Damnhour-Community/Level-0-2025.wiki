@@ -27,18 +27,19 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 
 | Week | Topic                                                                                         | 
 |------|-----------------------------------------------------------------------------------------------|
-| [**Week 0**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-0-(Getting-Started)) | *Introduction to programming, online judges, and setting up your environment.*   |
-| [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-1-(Introduction-to-Cpp))                  | *Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and output, Errors, Comments.* |
-| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-2-(Conditions))                  | *Conditions: If-Else, Switch*|
-| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-3-(Loops))                  | *Loops: For, While, Do-while.*                                                                            |
-| [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-4-(Arrays))                  | *Arrays: 1D, 2D, and 3D arrays.*                                                                               |
-| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-5-(Functions))                  | *Functions: Creating and using functions, Built-in Functions.* |
-| [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-6-(Strings))                  | *Char Arrays, and Strings Functions.* |
-| [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-7-(Phase-2-Qualification))                  | *Revision for Phase 2 Qualification Contest* |
-| [**Week 8**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-8-(Time-Complexity-&-Recursion))                  | *Complexity Analysis, and Recursion.* |
-| [**Week 9**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-9-(Introduction-to-OOP-&-Pointers))                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
-| [**Week 10**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-10)                  |  *STL1: Vector, Pair, and Stack, Queue with implementation.*    |
-| [**Week 11**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-11)                  |  *STL3: Priority Queue, Deque, Set, Map.*    |
+| [**Week 0**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-00-(Getting-Started)) | *Introduction to programming, online judges, and setting up your environment.*   |
+| [**Week 1**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-01-(Introduction-to-Cpp))                  | *Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and output, Errors, Comments.* |
+| [**Week 2**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-02-(Conditions))                  | *Conditions: If-Else, Switch*|
+| [**Week 3**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-03-(Loops))                  | *Loops: For, While, Do-while.*                                                                            |
+| [**Week 4**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-04-(Arrays))                  | *Arrays: 1D, 2D, and 3D arrays.*                                                                               |
+| [**Week 5**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-05-(Functions))                  | *Functions: Creating and using functions, Built-in Functions.* |
+| [**Week 6**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-06-(Strings))                  | *Char Arrays, and Strings Functions.* |
+| [**Week 7**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-07-(Phase-2-Qualification))                  | *Revision for Phase 2 Qualification Contest* |
+| [**Week 8**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-08-(Time-Complexity-&-Recursion))                  | *Complexity Analysis, and Recursion.* |
+| [**Week 9**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-09-(Introduction-to-OOP-&-Pointers))                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
+| [**Week 10**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-10-(Arrays,-Vectors-&-Pairs))                  |  *Arrays and STL1: Vector, Pair with implementation.*    |
+| [**Week 11**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-11)                  |  *STL2: Queue, Stack and Deque with implementation.*    |
+| [**Week 12**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-12)                  |  *STL2: Queue, Stack and Deque with implementation.*    |
 ---
 
 ## 📖 How to Use This Wiki
