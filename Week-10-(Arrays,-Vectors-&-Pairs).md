@@ -9,7 +9,7 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 
 | 📝 **Topic**                            | **Type**         | 🔗 **Link**                                                                                     |
 |-----------------------------------------|------------------|------------------------------------------------------------------------------------------------|
-| **Vector Implementation Using Arrays (2024 Session)**  | 🎬 Video         | ▶ Watch Here (Not Yet)                                                           |
+| **Vector Implementation (2024 Session)**  | 🎬 Video         | ▶ Watch Here (Not Yet)                                                           |
 | **STL: Vector and Pairs (2024 Session)**               | 🎬 Video         | [▶ Watch Here](https://youtu.be/HtdYBJ2JwAk?si=uRDaG_58sZqEhOml&t=2850)                        |
 | **Data Structure (Vector 1 to 5)**    | 🎬 Playlist      | [▶ Watch Here](https://www.youtube.com/watch?v=wgLnBBreDik&list=PLPt2dINI2MIakv7o9fNNV1yIt9Hr6jXCA&index=3) |
 | **STL (Vector & Pair)**                 | 🎬 Video         | [▶ Watch Here](https://www.youtube.com/watch?v=KAS83uXf_8s) [00:00 -> 19:19] & [20:51 -> 23:18] |
