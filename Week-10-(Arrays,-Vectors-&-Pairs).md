@@ -25,7 +25,7 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 | 📝 **Topic**              | 🔗 **Link**                                                                 |
 |---------------------------|-----------------------------------------------------------------------------|
 | 🎬 **Recording**          | [Watch](https://youtu.be/)                                                 |
-| 📄 **Slides**             | [View](https://example.com)                                                |
+| 📄 **Slides**             | [View](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Lecture/Slides.html)                                                |
 | 🔍 **Problems**           | Coming Soon                                                                |
 | 💻 **Codes and Solutions**| [Codes](https://github.com/example)                                        |
 
