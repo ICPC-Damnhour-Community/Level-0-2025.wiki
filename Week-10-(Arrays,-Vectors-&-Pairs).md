@@ -59,12 +59,12 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |---------|-------------------------------------------------|-------------------------------------------------------------------------------|
-| **A - [Ramadan Karim](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/A)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/example) |
-| **B - [Marhab Shah Elsom Marhab](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/B)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/example) |
-| **C - [Ramadan Ahln](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/C)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/example) |
-| **D - [Kol Sana W Ento Taybeen](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/D)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/example) |
-| **E - [Ramadan Gana](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/E)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/example) |
-| **F - [Wahawi Ya Wahawi](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/F)** | [Watch Solution](https://youtu.be/)          | [Code](https://github.com/example) |
+| **A - [Ramadan Karim](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/A)** | [Watch Solution](https://youtu.be/3g0zA-D-nyU?si=64wa8f_69Mp5E5UG)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Contest-Upsolving/A.cpp) |
+| **B - [Marhab Shah Elsom Marhab](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/B)** | [Watch Solution](https://youtu.be/3g0zA-D-nyU?si=eybNQ7_D7W_g9VxD&t=139)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Contest-Upsolving/B.cpp) |
+| **C - [Ramadan Ahln](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/C)** | [Watch Solution](https://youtu.be/3g0zA-D-nyU?si=YUqDprLyB8IEjuZ6&t=237)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Contest-Upsolving/C.cpp) |
+| **D - [Kol Sana W Ento Taybeen](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/D)** | [Watch Solution](https://youtu.be/3g0zA-D-nyU?si=bBFkaoQsjkG35J6p&t=783)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Contest-Upsolving/D.cpp) |
+| **E - [Ramadan Gana](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/E)** | [Watch Solution](https://youtu.be/3g0zA-D-nyU?si=hQ4D-T-WKl5_Q-yx&t=969)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Contest-Upsolving/E.cpp) |
+| **F - [Wahawi Ya Wahawi](https://codeforces.com/group/SnfUB5k8OZ/contest/591862/problem/F)** | [Watch Solution](https://youtu.be/3g0zA-D-nyU?si=vGKr7hQptf18ymoz&t=1215)          | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Contest-Upsolving/F.cpp) |
 ## 💬 Community Support
 
 For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
