@@ -33,15 +33,23 @@ Welcome to Week 10! 🎉 This week, you'll explore how arrays can be encapsulate
 
 ## 📄 Practice Sheet
 
-- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/example)
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/697432)
 
 ### **Problems**
 
 | 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
 |----------------------|----------------------|----------------------|
-| **A -** Problem 1    | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **B -** Problem 2    | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
-| **C -** Problem 3    | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **A - Two Friends** | [Watch Solution](https://youtu.be/I6jHWAYVzGo?t=153) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/A.cpp) |
+| **B - Yet Another Broken Keyboard** | [Watch Solution](https://youtu.be/I6jHWAYVzGo?t=1742) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/B.cpp) |
+| **C - Cells Arrangement** | [Watch Solution](https://youtu.be/I6jHWAYVzGo?t=3492) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/C.cpp) |
+| **D - Farmer John's Card Game** | [Watch Solution](https://youtu.be/I6jHWAYVzGo?t=4463) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/D.cpp) |
+| **E - Game of Mathletes** | [Watch Solution](https://youtu.be/Ka76qIA2fzs?t=17) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/E.cpp) |
+| **F - Wasted Time** | [Watch Solution](https://youtu.be/Ka76qIA2fzs?t=955) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/F.cpp) |
+| **G - Burglar and Matches** | [Watch Solution](https://youtu.be/Ka76qIA2fzs?t=2150) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/G.cpp) |
+| **H - Summer Sell-Off** | [Watch Solution](https://youtu.be/Ka76qIA2fzs?t=3340) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/H.cpp) |
+| **I - Dislike of Threes** | [Watch Solution](https://youtu.be/VVNiu_khakM?t=0) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/I.cpp) |
+| **J - Advantage** | [Watch Solution](https://youtu.be/VVNiu_khakM?t=510) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/J.cpp) |
+| **K - Nene's Game** | [Watch Solution](https://youtu.be/VVNiu_khakM?t=1110) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-10/Sheet-Upsolving/K.cpp) |
 
 ---
 
