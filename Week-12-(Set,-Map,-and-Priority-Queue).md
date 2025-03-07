@@ -1,0 +1,74 @@
+# Set, Map, and Priority Queue
+
+Welcome to Week 12! 🎉 This week, we will explore three essential data structures: **Set, Map, and Priority Queue**. These structures play a crucial role in solving a wide range of computational problems efficiently. Understanding their implementation and use cases will enhance your problem-solving skills. Let’s dive in! 🚀
+
+---
+
+## 📚 **Resources**
+
+| 📝 **Topic**                         | **Type**         | 🔗 **Link**                                                                                     |
+|--------------------------------------|------------------|------------------------------------------------------------------------------------------------|
+| **Priority Queue & Set (2024 Session)** | 🎬 Video  | [▶ Watch Here](https://youtu.be/aANctpuqSSY?si=9IDmED4_iHHNEmYY&t=2656)  |
+| **Map (2024 Session)**                 | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=ZdOJrdpgXcM) |
+| **Set**                              | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=u9MlGkEwf_4) |
+| **Map**                              | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=6Lf9llfyHjE) |
+| **Compare Functions**                | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=_9Rrq0q51BQ) |
+| **Sets & Maps (Intro)**               | 📖 Article | [Read Here](https://usaco.guide/bronze/intro-sets?lang=cpp)  |
+| **More on Sets, Maps & Priority Queues** | 📖 Article | [Read Here](https://usaco.guide/silver/intro-sorted-sets?lang=cpp)  |
+| **Sets with Comparators**            | 📖 Article | [Read Here](https://usaco.guide/silver/custom-cpp-stl?lang=cpp)  |
+
+---
+
+## 🎥 **Additional Learning - Prof. Mostafa Saad**
+
+| 📝 **Topic**              | 🔗 **Link**                                                                 |
+|---------------------------|-----------------------------------------------------------------------------|
+| **Heap**                 | [▶ Watch Here](https://www.youtube.com/watch?v=8GqjRhlmccg)  |
+| **Binary Search Tree**    | [▶ Watch Here](https://www.youtube.com/watch?v=ujkHdLMwirM)  |
+| **Hash Table**           | [▶ Watch Here](https://www.youtube.com/watch?v=Rp3KxUdV09Y)  |
+
+---
+
+## 🎥 Lecture Session
+
+| 📝 **Topic**              | 🔗 **Link**                                                                 |
+|---------------------------|-----------------------------------------------------------------------------|
+| 🎬 **Recording**          | [Watch](https://youtu.be/)                                                 |
+| 📄 **Slides**             | [View](https://icpc-damnhour-community.github.io/Level-0-2025/Week-12/Lecture/Slides.html) |
+| 🔍 **Problems**           | Coming Soon                                                                |
+| 💻 **Codes and Solutions**| [Codes](https://github.com/example)                                        |
+
+---
+## 📄 Practice Sheet
+
+- **Sheet Link**: [Access Problem Sheet](https://vjudge.net/contest/)
+
+### **Problems**
+
+| 🔍 **Problem Name** | 🎥 **Video Solution** | 💻 **Code Solution** |
+|----------------------|----------------------|----------------------|
+| **A - Problem** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-12/Sheet-Upsolving/A.cpp) |
+| **B - Problem** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-12/Sheet-Upsolving/B.cpp) |
+| **C - Problem** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-12/Sheet-Upsolving/C.cpp) |
+
+---
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/591862)
+- **Problems Overview:**
+
+| 🔍 Problem | 🎥 Video Tutorial | 🔗 Code Solution |
+|-----------|------------------|------------------|
+| **A - Contest Problem A** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **B - Contest Problem B** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **C - Contest Problem C** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+| **D - Contest Problem D** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
+
+---
+## 💬 Community Support
+
+For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
+
+---
+
+✨ **Good luck, and have a great week!** 🎉
