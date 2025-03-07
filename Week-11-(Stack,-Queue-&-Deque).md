@@ -53,7 +53,6 @@ Welcome to Week 11! 🎉 This week, you'll dive into fundamental linear data str
 | **L - Simple Text Editor** | [Watch Solution](https://youtu.be/N5kb1V7854U?t=2407) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2025/blob/main/Week-11/Sheet-Upsolving/L.cpp) |
 
 ---
----
 
 ## 🏆 Weekly Contest
 - **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/SnfUB5k8OZ/contest/591862)
@@ -66,3 +65,11 @@ Welcome to Week 11! 🎉 This week, you'll dive into fundamental linear data str
 | **C - Contest Problem C** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 | **D - Contest Problem D** | [Watch Solution](https://youtu.be/) | [Code](https://github.com/example) |
 
+---
+## 💬 Community Support
+
+For any questions, join the discussion in our Discord’s **#community-chat**. We’re here to help you every step of the way!
+
+---
+
+✨ **Good luck, and have a great week!** 🎉
