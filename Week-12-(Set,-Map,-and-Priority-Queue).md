@@ -13,6 +13,8 @@ Welcome to Week 12! 🎉 This week, we will explore three essential data structu
 | **Set**                              | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=u9MlGkEwf_4) |
 | **Map**                              | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=6Lf9llfyHjE) |
 | **Compare Functions**                | 🎬 Video  | [▶ Watch Here](https://www.youtube.com/watch?v=_9Rrq0q51BQ) |
+| **Operator Overloading** | 🎬 Video | [▶ Watch Here](https://youtu.be/TtBi7k--rR0?si=-Vzrysx0XQLn1ks-&t=2629) [this part until 01:06:30]|
+| **Comparators** | 📖 Article |  [Read Here](https://usaco.guide/silver/sorting-custom?lang=cpp)|
 | **Sets & Maps (Intro)**               | 📖 Article | [Read Here](https://usaco.guide/bronze/intro-sets?lang=cpp)  |
 | **More on Sets, Maps & Priority Queues** | 📖 Article | [Read Here](https://usaco.guide/silver/intro-sorted-sets?lang=cpp)  |
 | **Sets with Comparators**            | 📖 Article | [Read Here](https://usaco.guide/silver/custom-cpp-stl?lang=cpp)  |
