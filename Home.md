@@ -39,7 +39,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 | [**Week 9**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-09-(Introduction-to-OOP-&-Pointers))                  |  *Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).*    |
 | [**Week 10**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-10-(Arrays,-Vectors-&-Pairs))                  |  *Arrays and STL1: Vector, Pair with implementation.*    |
 | [**Week 11**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-11)                  |  *STL2: Queue, Stack and Deque.*    |
-| [**Week 12**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-12)                  |  *STL2: Priority_queue, Set and Map.*    |
+| [**Week 12**](https://github.com/ICPC-Damnhour-Community/Level-0-2025/wiki/Week-12)                  |  *STL3: Priority_queue, Set and Map.*    |
 ---
 
 ## 📖 How to Use This Wiki
